@@ -6,8 +6,9 @@
 
 | Command | Version | Purpose |
 |---|---:|---|
-| `/dsp` | 0.4.1 | Compact Dr. Signalproof resolver and public Library shell |
+| `/dsp` | 0.4.2 | Compact Dr. Signalproof resolver and public Library shell |
 | `help` | 0.1.0 | Registry-backed command discovery |
+| `explain` | 0.1.0 | Audio-complete explanation of visual and structured information without screen dependency |
 | `research` | 0.1.0 | Minimum necessary evidence gathering through `signalproof-research` |
 | `authorize` | 0.1.0 | Exact bounded authorization handler |
 | `complete` | 0.1.3 | Bounded completion with Framework inheritance and mandatory no-terminal application launch gate, Build Spawn Debug and human acceptance |
@@ -41,6 +42,7 @@
 
 - `/dsp` -> `commands/dsp.md`
 - `help` -> `commands/help.md`
+- `explain` -> `commands/explain.md`
 - `research` -> `commands/research.md`
 - `authorize` -> `commands/authorize.md`
 - `complete` -> `commands/complete.md`
@@ -85,6 +87,7 @@ Preferred guided route:
 Examples retained for compatibility:
 
 - `/dsp help` -> `help`
+- `/dsp explain` -> `explain`
 - `/dsp complete` -> `complete`
 - `/dsp download` -> `download`
 - `/dsp stop-hermes` -> `stop-hermes`
@@ -103,6 +106,7 @@ Examples retained for compatibility:
 ## Conversational aliases
 
 - `help` -> `help`
+- `explain this` / `explain the table` / `explain for listening` -> `explain`
 - `research` -> `research`
 - `complete` / `finish this` -> `complete` when invoking bounded completion
 - `download` / `download this` / `download that` -> `download`
