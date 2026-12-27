@@ -1,5 +1,12 @@
 # Changelog
 
+## [explain 0.1.0 / dsp 0.4.2] - Proposed - 2026-12-27
+
+- Add `/dsp explain` with transport-safe aliases and registry-backed discovery.
+- Require detailed, audio-complete explanations of visual or structured material, with conversational prose preferred for read-aloud and no-table requests.
+- Preserve entry-level information, relevant values, comparisons, uncertainty, implications, and all existing authority boundaries.
+- Include synthetic acceptance scenarios; runtime evidence and governed promotion remain separate.
+
 ## [signalproof-app-launch 0.1.0 / complete 0.1.3 / build-git 0.2.8] - Active - 2026-10-27
 
 - Owner accepted the direct, console-free Signal Caster Windows EXE launch; the exact implementation uses Windows GUI-subsystem compilation and a self-owned loopback host, not OS installer registration.
