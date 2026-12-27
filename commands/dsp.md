@@ -1,7 +1,7 @@
-# `/dsp` - Dr. Signalproof Command Shell V0.4.1
+# `/dsp` - Dr. Signalproof Command Shell V0.4.2
 
 **Status:** ACTIVE  
-**Version:** 0.4.1  
+**Version:** 0.4.2  
 **Owner:** Doc Reo
 
 ## Purpose
@@ -78,6 +78,10 @@ dsp-download
 /dsp-help
 dsp help
 dsp-help
+/dsp explain
+dsp explain
+/dsp-explain
+dsp-explain
 ```
 
 ## Canonical resolution
@@ -85,6 +89,7 @@ dsp-help
 | DSP form | Canonical command |
 |---|---|
 | `help` | `help` |
+| `explain`, `explain <target>` | `explain` with target preserved |
 | `research` | `research` |
 | `complete`, `finish this` | `complete` |
 | `download` | `download` |
@@ -156,6 +161,7 @@ Stages may be skipped only when current evidence proves them N/A or still satisf
 - `/dsp cut-chase` -> `cut-chase`.
 - `/dsp cut-cost` -> `cut-cost`, read-only measured efficiency audit.
 - `/dsp help` -> `help`, current registry-backed help.
+- `/dsp explain` -> `explain`, audio-complete explanation and standing presentation preference when adopted.
 
 ## Public Library navigation
 
